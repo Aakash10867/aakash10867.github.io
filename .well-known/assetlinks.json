@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.aakash10867.movieswipe",
+    "sha256_cert_fingerprints": ["F7:E3:1D:D9:B6:E4:E8:94:C7:16:83:8C:98:8A:E3:48:82:E7:7B:BD:94:B8:E2:B8:19:A1:76:3B:21:CC:7C:49"]
+  }
+}]
